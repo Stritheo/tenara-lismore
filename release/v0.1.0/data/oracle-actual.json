@@ -1,0 +1,42 @@
+[
+ {
+  "id": "repair_included",
+  "tenara_accom": 1400,
+  "shortfall": 0,
+  "insurer_debt": 0,
+  "waiver": 0,
+  "borrower_residual": 0
+ },
+ {
+  "id": "repair_excluded",
+  "tenara_accom": 0,
+  "shortfall": 0,
+  "insurer_debt": 0,
+  "waiver": 0,
+  "borrower_residual": 0
+ },
+ {
+  "id": "exit_insurer",
+  "tenara_accom": 0,
+  "shortfall": 130000,
+  "insurer_debt": 130000,
+  "waiver": 0,
+  "borrower_residual": 0
+ },
+ {
+  "id": "exit_lender",
+  "tenara_accom": 0,
+  "shortfall": 130000,
+  "insurer_debt": 0,
+  "waiver": 130000,
+  "borrower_residual": 0
+ },
+ {
+  "id": "exit_household",
+  "tenara_accom": 0,
+  "shortfall": 130000,
+  "insurer_debt": 0,
+  "waiver": 0,
+  "borrower_residual": 130000
+ }
+]

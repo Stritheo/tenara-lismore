@@ -1,0 +1,2383 @@
+{
+ "model_version": "0.1.0",
+ "seed": 20220228,
+ "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+ "git_sha": "uncommitted",
+ "written_by": "claude-opus-5-5, effort high",
+ "model_date": "2026-12-13T12:03:13+11:00",
+ "runs": [
+  {
+   "run_id": "R3db8455899c7",
+   "spec": {
+    "event": "F10",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "38e3e7acab5045bd",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R5b675f06300d",
+   "spec": {
+    "event": "F10",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "4649e5e0856ac444",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Raa1e5e25f523",
+   "spec": {
+    "event": "F10",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "9657301296df7c0c",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rcc40e80175b7",
+   "spec": {
+    "event": "F10",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "98743f7e01e4ce6c",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R2978b6605ac8",
+   "spec": {
+    "event": "F10",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "de47ee82f3835664",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R7a7045bfdd85",
+   "spec": {
+    "event": "F10",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "d18554a616ed8e2f",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R81b1d87bc41d",
+   "spec": {
+    "event": "F10",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "d4bf125164463cc7",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rc01eb64a11b2",
+   "spec": {
+    "event": "F10",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "fb69c260fda713a1",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rd980626af455",
+   "spec": {
+    "event": "F10",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "20f23b806f8c85d6",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R56fad2e2aef3",
+   "spec": {
+    "event": "F10",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "3d49ebb2704b38d6",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R2d5d128e5eb3",
+   "spec": {
+    "event": "F10",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "5c6bc117de94afca",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R5b00f74d95ec",
+   "spec": {
+    "event": "F10",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "a6836641800c8a42",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Raf75fa684861",
+   "spec": {
+    "event": "F10",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "f643993c0e769172",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R43e096ae2c03",
+   "spec": {
+    "event": "F10",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "e730c4dc7a817755",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Re62117b4131d",
+   "spec": {
+    "event": "F10",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "5d854b4130992666",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rcb47d42ea287",
+   "spec": {
+    "event": "F10",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "04bfe8d7c195013d",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rd0c2d2f80140",
+   "spec": {
+    "event": "F10",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "00603abba6fbcbeb",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R7cba38ba81ac",
+   "spec": {
+    "event": "F10",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "643e1581285f521e",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R697bbd2ae825",
+   "spec": {
+    "event": "F10",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "92e04e977dca7946",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R8fe362bf6559",
+   "spec": {
+    "event": "F10",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "45aa508021e816bd",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rad3fab7628e1",
+   "spec": {
+    "event": "F10",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "b0da912f15279c00",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rfcf920b7e6c3",
+   "spec": {
+    "event": "F10",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "1364d8f40af4b0e5",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R46a7765dc34b",
+   "spec": {
+    "event": "F10",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "05f7ca1f795d8387",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rfdc303389038",
+   "spec": {
+    "event": "F10",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "d5471a16fd1176a6",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R51dbb9d24817",
+   "spec": {
+    "event": "F10",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "22b13ac8c7a8acef",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R3f88b859a773",
+   "spec": {
+    "event": "F10",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "00953f2d37d68d95",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "Rb74bbc713b8b",
+   "spec": {
+    "event": "F10",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "d8e4eeb252bc1bec",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R6ac812762c72",
+   "spec": {
+    "event": "F10",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "ff19e099b0d4f8cf",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R0dfb15d9b17c",
+   "spec": {
+    "event": "F10",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "8693acba4a55b8ea",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R242631463173",
+   "spec": {
+    "event": "F10",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "20ac4bbb6dee6674",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.115,
+   "max_delay_weeks": 2
+  },
+  {
+   "run_id": "R7e4c15c9aca3",
+   "spec": {
+    "event": "F100",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "b97a29f481b51c05",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R7f582da52af6",
+   "spec": {
+    "event": "F100",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "68f6fe9da07533ff",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rb860bade7874",
+   "spec": {
+    "event": "F100",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "d7cc9c2714c0a409",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R6695dc7971b6",
+   "spec": {
+    "event": "F100",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "e1b2f67f30103274",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rbf73f6e1af41",
+   "spec": {
+    "event": "F100",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "542e64eafe188f86",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R873bac68268b",
+   "spec": {
+    "event": "F100",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "e114ddf16324e2c8",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R9bff508b8f21",
+   "spec": {
+    "event": "F100",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "e8f09a0c0d1d751d",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R17ebec09ed85",
+   "spec": {
+    "event": "F100",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "cdf778a3cef16633",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R70fe0d0959c1",
+   "spec": {
+    "event": "F100",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "51b6b25951abd7fb",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R90fca9d8e429",
+   "spec": {
+    "event": "F100",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "364961e5fa3eeb80",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rbf305af48d81",
+   "spec": {
+    "event": "F100",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "0f4e35f2d9ae5243",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Ra8c0a8819fcc",
+   "spec": {
+    "event": "F100",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "dc1a00deb1e297fa",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rc857ebd9f4b9",
+   "spec": {
+    "event": "F100",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "4f740d0319f5206c",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rb33ce296fcf1",
+   "spec": {
+    "event": "F100",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "c8285e48ae065f16",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rb56ea2a2e80c",
+   "spec": {
+    "event": "F100",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "51c2de32ad22bee5",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R8b7eb2ca31b3",
+   "spec": {
+    "event": "F100",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "f991cf2202207f41",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R826a4005c7f3",
+   "spec": {
+    "event": "F100",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "6c4faa5efc505aa6",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rc7007b25b559",
+   "spec": {
+    "event": "F100",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "9f1497654ae4b3fb",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rbc6b799f6d4d",
+   "spec": {
+    "event": "F100",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "09106b44aa3c9b4f",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R19fecec140e6",
+   "spec": {
+    "event": "F100",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "210ed7e7f7b275ff",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R1f7157a14d36",
+   "spec": {
+    "event": "F100",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "e7b3069ee3afadee",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R2c559e6a8c66",
+   "spec": {
+    "event": "F100",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "a9abecc89e9cfc26",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R05e3325ea3cd",
+   "spec": {
+    "event": "F100",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "65dc95f7f37bf2d4",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R5f096857413b",
+   "spec": {
+    "event": "F100",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "9e60ba559a8896fb",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R617a90d7c5f9",
+   "spec": {
+    "event": "F100",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "9ebd01e832829328",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rc342f3d6fdca",
+   "spec": {
+    "event": "F100",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "3e58fb260b8479f4",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R5fa54e675dfd",
+   "spec": {
+    "event": "F100",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "4b8959b69e80b11a",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Raf4c8a1dd031",
+   "spec": {
+    "event": "F100",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "ec176185a03dbdf5",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rd0b0d2b34351",
+   "spec": {
+    "event": "F100",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "5a3ac85f9ba9689d",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R1af07d0744f6",
+   "spec": {
+    "event": "F100",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "88094e6e68c5d6a2",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.212,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rcf389c327c42",
+   "spec": {
+    "event": "F200",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "ea8c9a4c8a0d59b6",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R90bf784952fd",
+   "spec": {
+    "event": "F200",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "e4d3ca312dd5d86c",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R37dbad40d7a2",
+   "spec": {
+    "event": "F200",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "58bd472d7dd58036",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R75adb6e8967c",
+   "spec": {
+    "event": "F200",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "5c21c265272a8381",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rd82efc3ab8cb",
+   "spec": {
+    "event": "F200",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "5bfe0a47dade315e",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R29394452994a",
+   "spec": {
+    "event": "F200",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "5bcebee21d0ff260",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R37192861e812",
+   "spec": {
+    "event": "F200",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "d9e1dadeba023382",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R4a8888e07490",
+   "spec": {
+    "event": "F200",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "2efa48a6a3e5d074",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rdd23befa8242",
+   "spec": {
+    "event": "F200",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "3ca92e96b29c8706",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rc3216bf6ef35",
+   "spec": {
+    "event": "F200",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "07fb757c7e586009",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R4c5bb56344d1",
+   "spec": {
+    "event": "F200",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "3d548cd9daa59d91",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R53622225e77f",
+   "spec": {
+    "event": "F200",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "58121c1ac5b247ae",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R005f3c40c45b",
+   "spec": {
+    "event": "F200",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "4c8b5ff23882c9a7",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R2875c966663c",
+   "spec": {
+    "event": "F200",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "39370c16d85cfd23",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R03db29bdfe24",
+   "spec": {
+    "event": "F200",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "f4a1f57cb1bf184e",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R5832428386c6",
+   "spec": {
+    "event": "F200",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "1795ce1083970c9e",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Ra4783dce2934",
+   "spec": {
+    "event": "F200",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "34753b57c0449998",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R767f64fe1b1f",
+   "spec": {
+    "event": "F200",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "6c4e616c2a59e5c0",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R45089a311f2c",
+   "spec": {
+    "event": "F200",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "0dcfa6d85984c638",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Re1888e115496",
+   "spec": {
+    "event": "F200",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "1b8dfc7a138a9c4f",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Ref3f66ccd09f",
+   "spec": {
+    "event": "F200",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "afd6d64c59441e1b",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R2fea3252084d",
+   "spec": {
+    "event": "F200",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "bfe1d344e878cbde",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R95cff5da2527",
+   "spec": {
+    "event": "F200",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "ce84b241473abb79",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Ra96bedfe4a62",
+   "spec": {
+    "event": "F200",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "63d84b6717b4b37c",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R4d72dcedc100",
+   "spec": {
+    "event": "F200",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "3176ec1da300b310",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rf61ddab615a1",
+   "spec": {
+    "event": "F200",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "c665919f2194230d",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R283ccc68daeb",
+   "spec": {
+    "event": "F200",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "64051de7ec4e70e9",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Re0d8f1229ae8",
+   "spec": {
+    "event": "F200",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "9d29f082d2c0c23d",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R0d540940bc79",
+   "spec": {
+    "event": "F200",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "9401b0fe676fc7d5",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "R69de9452c016",
+   "spec": {
+    "event": "F200",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "1408980dfe09ba04",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.233,
+   "max_delay_weeks": 3
+  },
+  {
+   "run_id": "Rfd11dbf7d6d9",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "17f3d5bdc81ef515",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rd23fb7ed836b",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "f7e1473c2c9acf59",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rdef9850888c2",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "baseline",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "8d0ab2a483969f4f",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R7ba17beb5bed",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "745dc5f11a755158",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rfd71756ef41d",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "c0482c65b6a66905",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rc1ad6897c113",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "baseline",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "5d51813f59fb9fd5",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R692ddf2d1f1b",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "78fc9b4348520427",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R3f580d2aebf1",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "557f004d40250d94",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Re5724b5f90fd",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "hardship",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "a5e5cb1ac078da06",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rf724a7cf80f6",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "465e12d157133ef1",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rd6b93e3724e4",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "71215c7a55fa90ad",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Ree0718137fd7",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "hardship",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "ea99550b47d855cc",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Ree9ce0fea640",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "7bb8d8e97e7de0fc",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Ra931622886f7",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "b6db6240bc9dd7e8",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rbc3c4d5dd214",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "21f78d3c9627638a",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rbb12d3eaabd4",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "d09c806bf1c3e808",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R331cd524eeb4",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "47dcc0b8f6de3944",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Ra52ee2076a82",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "bbefdf7d77f124c3",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rfd304b154da6",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "b2aea73512d53b43",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Red70e0ecf12f",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "219e56a0ab0cfb61",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R9277ec7e4101",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optout",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "8eca4323026ebd71",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R4cbae3c03697",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "6e0bb9bfe2f951a5",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Rc2ee4a2d8516",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "6c27d7112983d058",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R36699d38a8f1",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optout",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "98a3617f5585d94b",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "Ra7b3d443945b",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "883bc6947d3bcaa9",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R6e7d179bf80d",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "fc698d7562dab05a",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R2be8471c6bfb",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin_as",
+    "accom_paths": "all",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "39f1d6cf6e564dfb",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R7e09d3c51a7f",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "insurer",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "f02786fd5caca0e4",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R5f9a0ff56cb4",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "lender",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "cc90118471db7d4b",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  },
+  {
+   "run_id": "R4235c9933fcc",
+   "spec": {
+    "event": "REPLAY",
+    "policy": "optin_as",
+    "accom_paths": "rebuild_relocate",
+    "payer": "household",
+    "premium_aud": null,
+    "take_up": null,
+    "weekly_cap_aud": null
+   },
+   "scenario_hash": "35c1b8ef4f4c04a7",
+   "cohort_hash": "6701b36e418db14e1733f44c320bcbd4f36f7e10e77f76f2c23d661695f436b0",
+   "seed": 20220228,
+   "model_version": "0.1.0",
+   "n_cba": 1000,
+   "scarcity": 0.285,
+   "max_delay_weeks": 4
+  }
+ ],
+ "inputs_sha256": {
+  "inputs/starter/BRIEF.md": "a75b4d521833ca3d1719bb0f8697f24a01c93ae70cb32ef40f2acc97ec986e51",
+  "inputs/starter/START.md": "f5da9b9bfd6189e8a5aa204006612b56820bed96fc0c16799cda03010b7e1325",
+  "inputs/starter/assumptions.csv": "a72242e05b387db1f52019578903efc3bace1e312ff6a2c3fe8034156b61956d",
+  "inputs/starter/check.py": "9fa29117c69b42a1bddf46d2b84bee2d0323747c1db9d56f03298a4419c1656f",
+  "inputs/starter/environment.md": "9c6de78c5ba9c0297ae0a19df9a523dcd4b66acf2e9ffefcf1b7d79a32e92e8c",
+  "inputs/starter/oracle.json": "400fd0c4efbc5e755fc84d5a474cc1772c13c62d6b2c76a984f89e2fc0e04869",
+  "inputs/starter/sources.csv": "e29e4089f69cfa38bae6207ce4b5efb6974ff2bbda984b51ea7077494a7dad65",
+  "inputs/starter/worked-cases.md": "4fbfde851be11589ab890bf92751d7858aababb1bd20767782c3dd962f27b0ff",
+  "model/lismore_sim.py": "6097c322fd1196146d6212daa3d412e04fcbe1e589a9efa55d389133284bd41c",
+  "model/geometry.py": "9ec2afae6c7efdc4d3fc0f4a526e806dd7b18239046a1ab2d239deb44222a876",
+  "model/build.py": "13e158fae707e90579920c98d571d91ae37e6d6f9ddd9695555a98c3a493e211"
+ },
+ "outputs_sha256": {
+  "Tenara-Lismore-simulator.html": "7913d9aa884c65998debd3536e7c5194ef63e70e0fc262aef1225a99df3e2666",
+  "Tenara-Lismore-walkthrough.mp4": "6d8dc6bcd6d403a07dc300fbff915eda26b7d2fdbf67e83fd0e1e10b751c91f7",
+  "Tenara-Lismore.pptx": "e558bad559079799920f141e119397f8319fa1fb1f0c0f92f1307babd10fec3d",
+  "assumptions.csv": "d102e88e4408bc8c055c2354524aa39acfca840aedae03dbfc84d3f3c981b1bc",
+  "data/cohort.csv": "d3ab721711b968ba4e7148d524a7cd3a7db2a85683342b804e6d2308a1c572b7",
+  "data/hazard.csv": "4de03ab7665d7add06fc2b3e15262b35997437b4f5681b3ac2310648c43d5fd6",
+  "data/ledger.csv.gz": "a9eaa29607b15c7e39f004f951044d4edd75f7ccc8c1fd1899258e9b28cbd0a0",
+  "data/oracle-actual.json": "a114e23a5270eb85a664906ec5c4d9d6da99d8ab848646f1c002544b1d1df81d",
+  "data/outcomes.csv.gz": "47eca3f4c91234aac2c2a05c865edd01f4d294088482d2c18f64e6a248e34c4d",
+  "data/sim-data.json": "defc7001fa93aba0b767257769d58b0dd8576bb32dd88ba12a85f012cb6595d5",
+  "maps/map-F10-exposure.png": "2e2744969eb53700d37388434ced3315245e9032b6540d379cd5e2b8faa054cf",
+  "maps/map-F100-exposure.png": "ef2bcdb616795ad4efa3ef816fc46e941271ab8ad584bd53879825f7371e0b50",
+  "maps/map-F200-exposure.png": "7b6623870fc4b4c8c2c1450282fec9ba18f840ac9c09c93c80bb17a63e6a8c77",
+  "maps/map-REPLAY-diff-baseline-optout.png": "cb94ff8bc10d17a5539613e0657b571ea78c9e2a77c427421da1dd4abde8a23c",
+  "maps/map-REPLAY-diff-optin-optout.png": "a12f8eb8b14a248bb52bae386acf848640540b1d42031583fbd904f54305f8c8",
+  "maps/map-REPLAY-exposure.png": "1027d8ab1cf31bfd7125481f04c92c7da53edeb9d3504d60085a17c63c4ff0a6",
+  "scenario.csv": "884066b094e7d25e1a8500d3f0214afebab7d459df4d0eddc13aa7f3e341dcdf",
+  "sensitivity.csv": "39e9bca1be4c1e52e41883efb153172ce5efbe2724a4f3bd74c5ce8121f74e24",
+  "sources.csv": "d21c983b5f53f9cf46edff495a2a7b8775c01a36c4defe345e41a19b6483d76e"
+ },
+ "parameters": {
+  "cohort_size": 1000,
+  "seed": 20220228,
+  "cba_share_of_mortgages": 0.254,
+  "insured_share_flood": 0.23,
+  "insured_weight_by_band": {
+   "H": 0.25,
+   "M": 0.6,
+   "L": 1.0,
+   "N": 1.6
+  },
+  "mortgaged_homes_total": null,
+  "zone_weights": "see geometry.ZONES",
+  "ground_level_surface": "see ground_level()",
+  "event_levels_m": {
+   "F10": 10.3,
+   "F100": 12.4,
+   "F200": 13.0,
+   "FEB": 14.2,
+   "MAR": 11.6
+  },
+  "cbd_levee_crest_m": 10.9,
+  "floor_unknown_share": 0.08,
+  "high_set_share_floodplain": 0.45,
+  "weekly_accommodation_cost_aud": 650,
+  "tenara_weekly_cap_aud": 600,
+  "tenara_max_weeks": 52,
+  "home_insurer_accom_weeks": 26,
+  "annual_premium_aud": 240,
+  "premium_payer": "borrower",
+  "opt_in_take_up": 0.25,
+  "opt_out_rate": 0.1,
+  "opt_in_adverse_take_up": {
+   "H": 0.5,
+   "M": 0.35,
+   "L": 0.2,
+   "N": 0.12
+  },
+  "ordinary_hardship_request": 0.5,
+  "ordinary_hardship_months": 3,
+  "hardship_only_months": 6,
+  "mortgage_rate_pa": 0.062,
+  "living_cost_share": 0.55,
+  "income_shock": 0.25,
+  "total_loss_probability": {
+   "1.2-2.0": 0.2,
+   ">2.0": 0.5
+  },
+  "voluntary_exit_probability": {
+   "uninsured": 0.6,
+   "insured": 0.3
+  },
+  "sale_lag_months": 6,
+  "land_share_of_value": 0.45,
+  "post_flood_land_haircut": 0.5,
+  "selling_costs": 0.03,
+  "residual_recovery_rate": 0.5,
+  "regulatory_capital_relief": 0
+ }
+}

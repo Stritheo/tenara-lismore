@@ -1,0 +1,36 @@
+parameter,value,status,basis
+cohort_size,1000,agreed,Starter assumptions.csv: hold fixed in comparisons
+seed,20220228,engineering choice,Starter BRIEF.md
+cba_share_of_mortgages,0.254,sourced R (reported),"CBA 25.4% of ADI housing loans, APRA monthly ADI statistics March 2026 as reported by Broker News. National, all housing loans, not owner-occupier only, not Lismore. Applied at Miles's direction (13 Dec 2026) to select CBA's loans from all mortgaged homes. APRA's own workbook not yet read."
+insured_share_flood,0.23,sourced V (national proxy),"About 77% of the 242,000 homes at severe to extreme flood risk have no flood cover (Insurance Council of Australia estimate, cited in APRA, Mind the Gap, March 2026, s2.2.1). National, high-risk homes only; applied to the whole Lismore cohort at Miles's direction (13 Dec 2026). Likely understates cover on flood-free homes."
+insured_weight_by_band,"{""H"": 0.25, ""M"": 0.6, ""L"": 1.0, ""N"": 1.6}",illustrative,Miles's direction: insurance placed selectively where cover is affordable and accessible. Relative odds of holding flood cover by hazard band; the 23% total is held exactly.
+mortgaged_homes_total,null,derived,cohort_size / cba_share_of_mortgages; not checked against the 2021 Census count
+zone_weights,see geometry.ZONES,synthetic fixture,"Density by synthetic zone; not census counts; dots are artificial, no address"
+ground_level_surface,see ground_level(),synthetic fixture,Ground level rises with distance from the river and to the east. Not a DEM.
+event_levels_m,"{""F10"": 10.3, ""F100"": 12.4, ""F200"": 13.0, ""FEB"": 14.2, ""MAR"": 11.6}",synthetic fixture,"Illustrative flat water levels standing in for official layers that are unavailable this slice. Not gauge readings, not design flood levels, not AHD-verified."
+cbd_levee_crest_m,10.9,synthetic fixture,Illustrative; protects the CBD zone below it
+floor_unknown_share,0.08,synthetic fixture,Homes whose floor level is not known
+high_set_share_floodplain,0.45,synthetic fixture,High-set (raised) homes on the floodplain
+weekly_accommodation_cost_aud,650,illustrative,User-set; test against local costs
+tenara_weekly_cap_aud,600,illustrative,Starter: requires scenario input
+tenara_max_weeks,52,design hypothesis,Combined across shocks of one recovery
+home_insurer_accom_weeks,26,illustrative,Temporary accommodation in a home policy
+annual_premium_aud,240,illustrative,User-set. Never derived from the three stress events (starter assumptions.csv)
+premium_payer,borrower,illustrative,Starter: borrower; bank or shared as variants
+opt_in_take_up,0.25,illustrative,Take-up response unvalidated
+opt_out_rate,0.1,illustrative,Share who opt out under default enrolment
+opt_in_adverse_take_up,"{""H"": 0.5, ""M"": 0.35, ""L"": 0.2, ""N"": 0.12}",illustrative,Higher-risk homes select in; insured homes at 0.7 times (cover overlap)
+ordinary_hardship_request,0.5,illustrative,Share of affected who ask for hardship
+ordinary_hardship_months,3,illustrative,
+hardship_only_months,6,design hypothesis,Automatic pause for every displaced loan
+mortgage_rate_pa,0.062,illustrative,
+living_cost_share,0.55,illustrative,Non-housing living costs as a share of net income
+income_shock,0.25,illustrative,"Income lost while displaced, up to 3 months"
+total_loss_probability,"{""1.2-2.0"": 0.2, "">2.0"": 0.5}",illustrative,Depth alone cannot establish total loss: a structural draw is applied and verification takes until month 3
+voluntary_exit_probability,"{""uninsured"": 0.6, ""insured"": 0.3}",illustrative,Household choice after verified total loss; others rebuild
+sale_lag_months,6,illustrative,Verification to settlement of the land sale
+land_share_of_value,0.45,illustrative,
+post_flood_land_haircut,0.5,illustrative (direction from R source),PointData via Broker News (21 Mar 2024) reports land values 'halving' in North and South Lismore; no percentage given; graded R; applied to bands H and M
+selling_costs,0.03,illustrative,
+residual_recovery_rate,0.5,illustrative,Lender recovers half of unsecured residual
+regulatory_capital_relief,0,agreed (base case),Starter assumptions.csv

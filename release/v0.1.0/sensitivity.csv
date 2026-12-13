@@ -1,0 +1,39 @@
+axis,value,event,policy,enrolled,days_unhoused,default_ever,carrier_gross_claims,carrier_net_event,claims_per_participating
+opt_in_take_up,0.05,F100,optin,46,4599,47,72175473,-71071473,1569032
+opt_in_take_up,0.1,F100,optin,104,4578,45,86455473,-83959473,831303
+opt_in_take_up,0.25,F100,optin,273,4389,37,188529016,-181977016,690582
+opt_in_take_up,0.5,F100,optin,520,4151,26,348727817,-336247817,670630
+opt_in_take_up,0.75,F100,optin,751,3997,12,477669921,-459645921,636045
+opt_in_take_up,0.9,F100,optin,897,3801,5,530830165,-509302165,591784
+no_channel_difference,opt-in at opt-out retention,F100,optin_nochannel,896,3759,5,464114692,-442610692,517985
+weekly_cap_aud,300,F100,optout,896,3857,15,350016908,-328512908,390644
+weekly_cap_aud,450,F100,optout,896,3787,8,406281647,-384777647,453439
+weekly_cap_aud,600,F100,optout,896,3759,5,464114692,-442610692,517985
+weekly_cap_aud,650,F100,optout,896,1680,4,483392506,-461888506,539501
+annual_premium_aud,0,F100,optout,896,3759,5,464114692,-464114692,517985
+annual_premium_aud,120,F100,optout,896,3759,5,464114692,-453362692,517985
+annual_premium_aud,240,F100,optout,896,3759,5,464114692,-442610692,517985
+annual_premium_aud,480,F100,optout,896,3759,5,464114692,-421106692,517985
+annual_premium_aud,960,F100,optout,896,3759,5,464114692,-378098692,517985
+opt_in_take_up,0.05,REPLAY,optin,46,7994,78,98870291,-97766291,2149354
+opt_in_take_up,0.1,REPLAY,optin,104,7945,75,138112754,-135616754,1328007
+opt_in_take_up,0.25,REPLAY,optin,273,7623,62,348729318,-342177318,1277397
+opt_in_take_up,0.5,REPLAY,optin,520,7294,46,655847379,-643367379,1261245
+opt_in_take_up,0.75,REPLAY,optin,751,7084,24,918299477,-900275477,1222769
+opt_in_take_up,0.9,REPLAY,optin,897,6790,11,1126335211,-1104807211,1255669
+no_channel_difference,opt-in at opt-out retention,REPLAY,optin_nochannel,896,6657,11,1063517925,-1042013925,1186962
+weekly_cap_aud,300,REPLAY,optout,896,6832,33,854877630,-833373630,954104
+weekly_cap_aud,450,REPLAY,optout,896,6720,17,958136468,-936632468,1069349
+weekly_cap_aud,600,REPLAY,optout,896,6657,11,1063517925,-1042013925,1186962
+weekly_cap_aud,650,REPLAY,optout,896,3486,11,1098669897,-1077165897,1226194
+annual_premium_aud,0,REPLAY,optout,896,6657,11,1063517925,-1063517925,1186962
+annual_premium_aud,120,REPLAY,optout,896,6657,11,1063517925,-1052765925,1186962
+annual_premium_aud,240,REPLAY,optout,896,6657,11,1063517925,-1042013925,1186962
+annual_premium_aud,480,REPLAY,optout,896,6657,11,1063517925,-1020509925,1186962
+annual_premium_aud,960,REPLAY,optout,896,6657,11,1063517925,-977501925,1186962
+insured_share (alternative cohort),0.1,F100,baseline,0,4669,49,0,0,
+insured_share (alternative cohort),0.1,F100,optout,896,3808,5,464594692,-443090692,518521
+insured_share (alternative cohort),0.23,F100,baseline,0,4620,49,0,0,
+insured_share (alternative cohort),0.23,F100,optout,896,3759,5,464114692,-442610692,517985
+insured_share (alternative cohort),0.4,F100,baseline,0,4368,45,0,0,
+insured_share (alternative cohort),0.4,F100,optout,896,3535,5,453194692,-431690692,505798
