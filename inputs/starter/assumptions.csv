@@ -1,0 +1,15 @@
+parameter,starter_setting,status,sensitivity
+cohort_size,1000,agreed,hold fixed in comparisons
+seed,20220228,engineering choice,alternate seeds for robustness
+pool,eligible local owner occupier mortgages,design assumption,alternative wider lender pool separately
+enrolment,opt_out,scenario,opt_in or no Tenara
+accommodation_paths,repair rebuild relocate,scenario,rebuild relocate only
+shortfall_payer,insurer,scenario,lender waiver or household retains
+premium_payer,borrower,illustrative,bank or shared
+annual_premium_aud,,requires scenario input,never derive from the three stress events alone
+other_cover_offset,applicable benefit only,design assumption,test equivalent partial and absent
+weekly_accommodation_cap_aud,,requires scenario input,test against local costs
+take_up_response,,unvalidated,use transparent ranges by price risk and existing cover
+sale_and_recovery_lag_days,,unvalidated,vary assessment clearance sale and receipt separately
+risk_buffer_and_income_shock,,unvalidated,vary jointly with hardship and cash runway
+regulatory_capital_relief,0,base case,require independent evidence for any change

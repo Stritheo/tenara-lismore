@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:">
+<title>Tenara | Lismore simulator</title>
+<!-- Model: claude-opus-5-5, effort high. Built __BUILT__. Internal working material: not for external reliance or distribution. -->
+<style>
+@font-face{font-family:"Archivo Expanded";font-weight:700 760;src:url(data:font/woff2;base64,__FONT_EXP__) format("woff2")}
+@font-face{font-family:"Archivo";font-weight:400 600;src:url(data:font/woff2;base64,__FONT__) format("woff2")}
+:root{--ink:#111111;--paper:#FCFCFC;--raised:#FFFFFF;--stone:#6B6B70;--rule:#8A8A8F;--hair:#D8D8DB;--context:#CFCFD2;
+--first:#6F5BA8;--pos:#467F57;--caution:#B9801A;--alert:#9A3B2E;--flood:#2E4A5E;
+--display:"Archivo Expanded","Archivo","Helvetica Neue",Arial,sans-serif;--sans:"Archivo","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.4 var(--sans)}
+body{display:flex;flex-direction:column;height:100vh;overflow:hidden}
+header{display:flex;align-items:baseline;gap:24px;padding:14px 20px 10px;border-bottom:1px solid var(--rule)}
+h1{font:700 24px/1.1 var(--display);margin:0;letter-spacing:.01em}
+.sub{color:var(--stone);font-size:14px}
+.banner{padding:8px 20px;border-bottom:1px solid var(--rule);font-size:15px;background:var(--raised)}
+.banner b{font-weight:600}
+.chip{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(460px,1fr);gap:0;flex:1;min-height:0;overflow:hidden;grid-template-rows:minmax(0,1fr)}
+#mapwrap{position:relative;border-right:1px solid var(--rule);display:flex;flex-direction:column}
+#map{width:100%;flex:1;min-height:0;display:block;outline:none;cursor:crosshair}
+#map:focus-visible{outline:3px solid var(--first);outline-offset:-3px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;padding:8px 16px;border-top:1px solid var(--rule);font-size:15px}
+.legend span{white-space:nowrap}
+.legend svg{vertical-align:-2px;margin-right:6px}
+.maplabel{position:absolute;left:14px;top:10px;background:rgba(252,252,252,.92);padding:6px 10px;border:1px solid var(--hair);font-size:15px;max-width:70%}
+.maplabel b{font:700 17px/1.2 var(--display)}
+aside{display:flex;flex-direction:column;overflow:auto;min-height:0}
+section{padding:12px 18px;border-bottom:1px solid var(--rule)}
+h2{font:700 15px/1.2 var(--display);margin:0 0 8px;text-transform:none}
+.controls{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;font-size:15px}
+select,button{font:15px var(--sans);color:var(--ink);background:var(--raised);border:1px solid var(--rule);padding:5px 8px;border-radius:0}
+button{cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+button:focus-visible,select:focus-visible{outline:3px solid var(--first);outline-offset:1px}
+.seg{display:flex;gap:0}.seg button+button{border-left:0}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{padding:4px 6px;border-bottom:1px solid var(--hair);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:600;border-bottom:1px solid var(--ink)}
+td.note{color:var(--stone);font-size:12.5px;text-align:left}
+.fav{color:var(--pos)}.adv{color:var(--alert)}
+.tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:1.5px solid var(--ink)}
+.tl li{position:relative;margin:0 0 6px;font-size:14.5px}
+.tl li:before{content:"";position:absolute;left:-19px;top:6px;width:8px;height:8px;background:var(--ink)}
+.tl .d{color:var(--stone);font-size:12.5px;margin-right:6px}
+.tag{display:inline-block;font-size:11.5px;border:1px solid var(--rule);padding:0 4px;margin-left:6px;color:var(--stone);white-space:nowrap}
+.tag.fx{border-color:var(--flood);color:var(--flood)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.muted{color:var(--stone)}
+details{font-size:13.5px}details summary{cursor:pointer;font-weight:600}
+footer{padding:6px 20px;font-size:12.5px;color:var(--stone);border-top:1px solid var(--rule)}
+.kbd{border:1px solid var(--rule);padding:0 4px;font-size:12px}
+@media (max-width:1100px){body{height:auto;overflow:auto}main{grid-template-columns:1fr}#mapwrap{height:70vh}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Lismore simulator</h1>
+  <div class="sub">Tenara | the same 1,000 synthetic CBA-eligible mortgaged homes under each policy | v__VERSION__ | built __BUILT__ | internal working material</div>
+</header>
+<div class="banner" id="banner"></div>
+<main>
+  <div id="mapwrap">
+    <canvas id="map" tabindex="0" role="application" aria-label="Map of Lismore with one dot per synthetic mortgaged home. Use arrow keys to move between eligible homes and Enter to open one."></canvas>
+    <div class="maplabel" id="maplabel" aria-live="polite"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <aside>
+    <section>
+      <h2>Scenario</h2>
+      <div class="controls">
+        <label for="ev">Flood</label><select id="ev"></select>
+        <label for="pa">Policy A</label><select id="pa"></select>
+        <label for="pb">Policy B</label><select id="pb"></select>
+        <label for="acc">Accommodation</label><select id="acc"></select>
+        <label for="pay">Shortfall</label><select id="pay"></select>
+        <span>Map</span>
+        <div class="seg" role="group" aria-label="Map view">
+          <button id="vExp" aria-pressed="true">Exposure</button>
+          <button id="vDiff" aria-pressed="false">Difference B vs A</button>
+          <button id="vOth" aria-pressed="true" title="Show homes with other lenders">Other lenders</button>
+        </div>
+        <span>Worked journeys</span>
+        <div class="seg"><button id="jRepair">Repair, top-up</button><button id="jExit">Total loss, exit</button></div>
+        <label for="jump">Go to home</label><select id="jump"></select>
+      </div>
+    </section>
+    <section>
+      <h2 id="sumtitle">Policy comparison, same event and cohort</h2>
+      <table id="sum"></table>
+      <p class="muted" style="font-size:12.5px;margin:6px 0 0">Every figure is summed from the scenario ledger by the model; this page does no financial arithmetic. Amounts AUD, nominal. Carrier result is one year's illustrative premium against one event: not annual pricing, and AEP events are not weighted together.</p>
+    </section>
+    <section id="hh"><h2>Household</h2><p class="muted">Select a dot on the map, use the arrow keys, or pick a worked journey.</p></section>
+    <section>
+      <details><summary>Assumptions register</summary><table id="asm"></table></details>
+      <details style="margin-top:6px"><summary>Source register</summary><table id="src"></table></details>
+    </section>
+  </aside>
+</main>
+<footer id="foot"></footer>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const S = {ev:"REPLAY", pa:"baseline", pb:"optout", acc:"all", pay:"insurer", view:"exp", others:true, sel:null};
+const fmtN = n => n==null ? "n/a" : n.toLocaleString("en-AU");
+function fmtAUD(c){ if(c==null) return "n/a"; const a=Math.abs(c)/100, s=c<0?"-":"";
+  if(a>=1e6) return s+"$"+(a/1e6).toFixed(2)+"m"; return s+"$"+Math.round(a).toLocaleString("en-AU"); }
+function fmtDiff(v,unit){ if(v==null) return "n/a"; if(v===0) return "0"; const sign=v>0?"+":"-";
+  return unit==="aud" ? sign+fmtAUD(Math.abs(v)) : sign+Math.abs(v).toLocaleString("en-AU"); }
+// Lower is better for every row except these, where the direction is not a welfare judgement.
+const NEUTRAL = new Set(["enrolled","premium","tenara_accom","tenara_shortfall","carrier_gross_claims","carrier_net_event","waiver","claims_per_eligible","claims_per_participating","displaced","days_displaced","days_funded","days_household_paid"]);
+const STATUS = ["Unaffected","Dry, access cut","Flooded over floor","Floor unknown"];
+
+function opt(sel, obj){ sel.innerHTML = Object.entries(obj).map(([k,v])=>`<option value="${k}">${typeof v==="string"?v:v.label}</option>`).join(""); }
+opt($("ev"), D.events); opt($("pa"), D.policies); opt($("pb"), D.policies); opt($("acc"), D.accom_paths); opt($("pay"), D.payers);
+$("ev").value=S.ev; $("pa").value=S.pa; $("pb").value=S.pb; $("acc").value=S.acc; $("pay").value=S.pay;
+
+// ---- map
+const cv=$("map"), ctx=cv.getContext("2d");
+let T={s:1,ox:0,oy:0,h:0};
+function fit(){ const r=cv.getBoundingClientRect(), dpr=window.devicePixelRatio||1;
+  cv.width=Math.round(r.width*dpr); cv.height=Math.round(r.height*dpr);
+  const s=Math.min(r.width/D.geo.w, r.height/D.geo.h)*0.98;
+  T={s:s*dpr, ox:(r.width-D.geo.w*s)/2*dpr, oy:(r.height-D.geo.h*s)/2*dpr, H:D.geo.h, dpr};
+}
+const px = (x,y)=>[T.ox+x*T.s, T.oy+(T.H-y)*T.s];
+const cbaPos = new Map(); D.cba_index.forEach((gi,ci)=>cbaPos.set(gi,ci));
+function key(pol){ return `${S.ev}|${pol}|${S.acc}|${S.pay}`; }
+function hrow(pol, ci){ return D.per_home[key(pol)][ci]; }
+function diffClass(ci){ const a=hrow(S.pa,ci), b=hrow(S.pb,ci);
+  // integer comparisons for the filter only: default (6), unhoused days (4), closing debt (7)
+  if(a[6]!==b[6]) return b[6]<a[6]?1:-1; if(a[4]!==b[4]) return b[4]<a[4]?1:-1; if(a[7]!==b[7]) return b[7]<a[7]?1:-1; return 0; }
+function shape(x,y,kind,r){ const d=T.dpr;
+  ctx.beginPath();
+  if(kind==="circle"){ ctx.arc(x,y,r*d,0,7); }
+  else if(kind==="square"){ ctx.rect(x-r*d,y-r*d,2*r*d,2*r*d); }
+  else if(kind==="diamond"){ ctx.moveTo(x,y-r*1.3*d); ctx.lineTo(x+r*1.3*d,y); ctx.lineTo(x,y+r*1.3*d); ctx.lineTo(x-r*1.3*d,y); ctx.closePath(); }
+  else if(kind==="tri"){ ctx.moveTo(x,y-r*1.3*d); ctx.lineTo(x+r*1.2*d,y+r*0.9*d); ctx.lineTo(x-r*1.2*d,y+r*0.9*d); ctx.closePath(); }
+}
+function style(code){ // exposure view
+  return [{k:"circle",f:null,s:"#6B6B70",r:2.2},{k:"square",f:null,s:"#B9801A",r:2.6},{k:"circle",f:"#2E4A5E",s:"#2E4A5E",r:3},{k:"diamond",f:null,s:"#111111",r:2.8}][code]; }
+function dstyle(c){ return c>0?{k:"tri",f:"#467F57",s:"#467F57",r:3.2}:c<0?{k:"square",f:"#9A3B2E",s:"#9A3B2E",r:3}:{k:"circle",f:"#CFCFD2",s:"#CFCFD2",r:1.8}; }
+function draw(){
+  fit(); ctx.clearRect(0,0,cv.width,cv.height); ctx.lineJoin="round";
+  ctx.strokeStyle="#D8D8DB"; ctx.lineWidth=1*T.dpr;
+  D.geo.roads.forEach(([n,p])=>{ctx.beginPath(); p.forEach(([x,y],i)=>{const[a,b]=px(x,y); i?ctx.lineTo(a,b):ctx.moveTo(a,b)}); ctx.stroke();});
+  ctx.strokeStyle="#2E4A5E"; ctx.lineWidth=2.4*T.dpr;
+  D.geo.rivers.forEach(([n,p])=>{ctx.beginPath(); p.forEach(([x,y],i)=>{const[a,b]=px(x,y); i?ctx.lineTo(a,b):ctx.moveTo(a,b)}); ctx.stroke();});
+  const ex=D.exposure[S.ev];
+  if(S.others){ ctx.fillStyle="#CFCFD2"; D.homes.forEach((h,i)=>{ if(h[3]) return; const[a,b]=px(h[1],h[2]); ctx.fillRect(a-1.1*T.dpr,b-1.1*T.dpr,2.2*T.dpr,2.2*T.dpr); }); }
+  const order=[0,3,1,2];
+  const items=D.homes.map((h,i)=>[h,i]).filter(([h])=>h[3]);
+  if(S.view==="exp"){
+    order.forEach(code=>items.forEach(([h,i])=>{ if(+ex[i]!==code) return; const st=style(code); const[a,b]=px(h[1],h[2]); shape(a,b,st.k,st.r);
+      if(st.f){ctx.fillStyle=st.f; ctx.fill();} ctx.strokeStyle=st.s; ctx.lineWidth=1.3*T.dpr; ctx.stroke(); }));
+  } else {
+    [0,1,-1].forEach(cls=>items.forEach(([h,i])=>{ const c=diffClass(cbaPos.get(i)); if(c!==cls) return; const st=dstyle(c); const[a,b]=px(h[1],h[2]); shape(a,b,st.k,st.r); ctx.fillStyle=st.f; ctx.fill(); }));
+  }
+  ctx.font=`${13*T.dpr}px Archivo, Arial`; ctx.fillStyle="#6B6B70"; ctx.textAlign="center";
+  ctx.font=`600 ${14*T.dpr}px Archivo, Arial`; ctx.lineWidth=4*T.dpr; ctx.strokeStyle="rgba(252,252,252,.95)"; ctx.fillStyle="#111";
+  D.geo.zones.forEach(([n,[x,y]])=>{const[a,b]=px(x,y); ctx.strokeText(n,a,b-16*T.dpr); ctx.fillText(n,a,b-16*T.dpr);});
+  ctx.textAlign="left"; ctx.font=`${11*T.dpr}px Archivo, Arial`;
+  ctx.fillText(D.geo.attribution+" | dots are synthetic, not addresses | north up | 1 km", 8*T.dpr, cv.height-8*T.dpr);
+  const kmpx=1000*T.s; ctx.strokeStyle="#111"; ctx.lineWidth=1.5*T.dpr; ctx.beginPath(); ctx.moveTo(cv.width-kmpx-14*T.dpr,cv.height-12*T.dpr); ctx.lineTo(cv.width-14*T.dpr,cv.height-12*T.dpr); ctx.stroke();
+  ctx.fillStyle="#111"; ctx.fillText("1 km", cv.width-kmpx-14*T.dpr, cv.height-18*T.dpr);
+  if(S.sel!=null){ const h=D.homes[S.sel]; const[a,b]=px(h[1],h[2]); ctx.strokeStyle="#6F5BA8"; ctx.lineWidth=3*T.dpr; ctx.beginPath(); ctx.arc(a,b,9*T.dpr,0,7); ctx.stroke(); }
+  label(); legend();
+}
+function counts(){ const ex=D.exposure[S.ev]; const c=[0,0,0,0]; D.cba_index.forEach(i=>c[+ex[i]]++); return c; }
+function label(){ const e=D.events[S.ev], c=counts();
+  $("maplabel").innerHTML = `<b>${e.label}</b><br>Synthetic fixture event. ${e.levels.map(([k,l,d])=>`${k==="MAR"?"Second shock, day "+d+": ":""}level ${l} m (illustrative)`).join("; ")}<br>Of ${fmtN(D.n_cba)} eligible homes: ${fmtN(c[2])} flooded over floor, ${fmtN(c[1])} dry with access cut, ${fmtN(c[3])} floor unknown, ${fmtN(c[0])} unaffected.`; }
+function sv(kind,f,s){ const p={circle:'<circle cx="7" cy="7" r="4.5"/>',square:'<rect x="2.5" y="2.5" width="9" height="9"/>',diamond:'<path d="M7 1.5 12.5 7 7 12.5 1.5 7Z"/>',tri:'<path d="M7 1.5 12.5 11.5H1.5Z"/>'}[kind];
+  return `<svg width="14" height="14" aria-hidden="true"><g fill="${f||"none"}" stroke="${s}" stroke-width="1.5">${p}</g></svg>`; }
+function legend(){
+  const L = S.view==="exp" ?
+   [[sv("circle","#2E4A5E","#2E4A5E"),"Flooded over floor"],[sv("square",null,"#B9801A"),"Dry, access cut"],[sv("diamond",null,"#111"),"Floor unknown"],[sv("circle",null,"#6B6B70"),"Unaffected"]] :
+   [[sv("tri","#467F57","#467F57"),"Better under B"],[sv("square","#9A3B2E","#9A3B2E"),"Worse under B"],[sv("circle","#CFCFD2","#CFCFD2"),"Same"]];
+  if(S.others) L.push([`<svg width="14" height="14" aria-hidden="true"><rect x="5" y="5" width="4" height="4" fill="#CFCFD2"/></svg>`,"Other lender (not in cohort)"]);
+  L.push(["", S.view==="exp"?"Eligible homes = CBA's share of mortgaged homes (synthetic)":"Order: default, then days without housing, then closing debt"]);
+  $("legend").innerHTML = L.map(([i,t])=>`<span>${i}${t}</span>`).join("");
+}
+// ---- summary
+function summary(){
+  const ka=key(S.pa), kb=key(S.pb), A=D.summaries[ka], B=D.summaries[kb];
+  const dk=`${S.ev}|${S.acc}|${S.pay}|${S.pa}|${S.pb}`, Df=D.pair_diffs[dk];
+  $("sumtitle").textContent = `${D.events[S.ev].label}: ${A.eligible_loans.toLocaleString("en-AU")} eligible loans`;
+  let h=`<thead><tr><th>Measure</th><th>A: ${D.policies[S.pa]}</th><th>B: ${D.policies[S.pb]}</th><th>B vs A</th></tr></thead><tbody>`;
+  D.summary_rows.forEach(([k,lab,unit,den])=>{
+    const f=unit==="aud"?fmtAUD:fmtN, d=Df[k];
+    let cls=""; if(!NEUTRAL.has(k) && d){ cls = d<0?"fav":"adv"; }
+    const word = cls==="fav"?" favourable":cls==="adv"?" adverse":"";
+    h+=`<tr><td>${lab}<div class="muted" style="font-size:12px">${den}</div></td><td>${f(A[k])}</td><td>${f(B[k])}</td><td class="${cls}">${fmtDiff(d,unit)}${word}</td></tr>`;
+  });
+  h+=`<tr><td>Households worse off than baseline<div class="muted" style="font-size:12px">default, housing days or closing debt; premium-only cost counted separately</div></td><td>${fmtN(A.households_worse_than_baseline)}<br><span class="muted">${fmtN(A.households_paid_premium_no_claim)} paid premium, no claim</span></td><td>${fmtN(B.households_worse_than_baseline)}<br><span class="muted">${fmtN(B.households_paid_premium_no_claim)} paid premium, no claim</span></td><td></td></tr>`;
+  $("sum").innerHTML=h+"</tbody>";
+}
+// ---- household
+const BASIS = {"synthetic fixture":"fx","illustrative input":"","design hypothesis":"","oracle-checked arithmetic":"","design rule":""};
+function tl(pol, hid){
+  if(S.acc!=="all"||S.pay!=="insurer") return `<p class="muted">Timeline shown for the default design (all pathways, insurer settles). Outcomes above reflect the current design.</p>`;
+  const t=(D.timelines[`${S.ev}|${pol}`]||{})[hid]; if(!t) return `<p class="muted">No events: not affected.</p>`;
+  return `<ul class="tl">${t.map(([d,txt,b])=>`<li><span class="d">day ${d}</span>${txt}<span class="tag ${BASIS[b]||""}">${b}</span></li>`).join("")}</ul>`;
+}
+function household(gi){
+  S.sel=gi; const ci=cbaPos.get(gi); const h=D.homes[gi];
+  if(ci==null){ $("hh").innerHTML=`<h2>${h[0]}</h2><p class="muted">Another lender's mortgage: not in the eligible cohort and not modelled.</p>`; draw(); return; }
+  const det=D.cba_detail[ci], a=hrow(S.pa,ci), b=hrow(S.pb,ci), ex=+D.exposure[S.ev][gi];
+  const F=D.per_home_fields, P=D.pathways;
+  const rows=[["Enrolled in Tenara",a[1]?"Yes":"No",b[1]?"Yes":"No"],["Pathway",P[a[0]],P[b[0]]],["Days displaced",fmtN(a[2]),fmtN(b[2])],["Days housed at no cost to household",fmtN(a[3]),fmtN(b[3])],["Days without secured housing",fmtN(a[4]),fmtN(b[4])],
+   ["Ever in arrears",a[5]?"Yes":"No",b[5]?"Yes":"No"],["Ever 90+ days in arrears",a[6]?"Yes":"No",b[6]?"Yes":"No"],["Premium paid",fmtAUD(a[12]*100),fmtAUD(b[12]*100)],["Tenara claims paid",fmtAUD(a[8]*100),fmtAUD(b[8]*100)],
+   ["Lender waiver",fmtAUD(a[9]*100),fmtAUD(b[9]*100)],["Shortfall retained by household",fmtAUD(a[10]*100),fmtAUD(b[10]*100)],["Own accommodation spend",fmtAUD(a[11]*100),fmtAUD(b[11]*100)],["Closing debt, month 24",fmtAUD(a[7]*100),fmtAUD(b[7]*100)]];
+  $("hh").innerHTML = `<h2>${h[0]} | ${det[0]} | synthetic household</h2>
+   <p style="margin:0 0 6px;font-size:14.5px">${STATUS[ex]} in this event. Hazard band ${det[1]}; floor ${det[2]==="known"?det[3]+" m above ground":"unknown"}; ground ${det[4]} m (synthetic); existing flood cover: ${det[5]?"yes":"no"}; loan ${fmtAUD(det[6]*100)}, instalment ${fmtAUD(det[7]*100)} a month. <span class="tag fx">synthetic fixture</span></p>
+   <table><thead><tr><th>Outcome</th><th>A</th><th>B</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</tbody></table>
+   <div class="cols" style="margin-top:10px"><div><h2>A: ${D.policies[S.pa]}</h2>${tl(S.pa,h[0])}</div><div><h2>B: ${D.policies[S.pb]}</h2>${tl(S.pb,h[0])}</div></div>`;
+  draw();
+}
+// ---- registers, banner, footer
+$("asm").innerHTML = "<thead><tr><th>Parameter</th><th>Value</th><th>Status</th></tr></thead><tbody>"+D.assumptions.map(([k,v,s,b])=>`<tr><td>${k}</td><td>${v==null?"":v}</td><td style="text-align:left">${s}<div class="muted" style="font-size:12px">${b}</div></td></tr>`).join("")+"</tbody>";
+$("src").innerHTML = "<thead><tr><th>Id</th><th style='text-align:left'>Source and status</th></tr></thead><tbody>"+D.sources.map(([i,n,l,u,s,note])=>`<tr><td>${i}</td><td style="text-align:left">${n}<div class="muted" style="font-size:12px">${u}: <b>${s}</b>. ${note} ${l}</div></td></tr>`).join("")+"</tbody>";
+function banner(){ const e=D.events[S.ev];
+  $("banner").innerHTML = `<span class="chip" style="background:var(--caution)"></span><b>Synthetic fixture.</b> Homes, floors and flood levels are synthetic; official layer ${e.official_layer}. CBA share ${(D.cba_share*100).toFixed(1)}% (reported, R); insured ${(D.insured_share*100).toFixed(0)}% placed toward lower-risk homes (national ICA figure, used as proxy). Policy terms are hypotheses: no endorsement, legality, price or capital relief is implied.`; }
+$("foot").innerHTML = `Model v${D.model_version}, seed ${D.seed}, cohort ${D.cohort_hash.slice(0,12)}, ${D.n_total.toLocaleString("en-AU")} synthetic mortgaged homes of which ${D.n_cba.toLocaleString("en-AU")} eligible. Written by claude-opus-5-5 at high effort. ${D.geo.attribution}. Keys: <span class="kbd">Arrow</span> next or previous eligible home, <span class="kbd">Enter</span> open, <span class="kbd">D</span> difference view, <span class="kbd">E</span> exposure view.`;
+// ---- jump list and keyboard
+function jumpList(){ const ex=D.exposure[S.ev]; const aff=D.cba_index.filter(i=>+ex[i]>0);
+  $("jump").innerHTML=`<option value="">${aff.length} affected eligible homes</option>`+aff.map(i=>`<option value="${i}">${D.homes[i][0]}: ${STATUS[+ex[i]]}</option>`).join(""); }
+$("jump").onchange=e=>{ if(e.target.value!=="") household(+e.target.value); };
+let kIdx=0;
+cv.addEventListener("keydown",e=>{
+  const list=D.cba_index; if(e.key==="ArrowRight"||e.key==="ArrowDown"){kIdx=(kIdx+1)%list.length; S.sel=list[kIdx]; draw(); e.preventDefault();}
+  else if(e.key==="ArrowLeft"||e.key==="ArrowUp"){kIdx=(kIdx-1+list.length)%list.length; S.sel=list[kIdx]; draw(); e.preventDefault();}
+  else if(e.key==="Enter"&&S.sel!=null){household(S.sel);} });
+document.addEventListener("keydown",e=>{ if(e.target.tagName==="SELECT") return; if(e.key==="d"||e.key==="D") setView("diff"); if(e.key==="e"||e.key==="E") setView("exp"); });
+cv.addEventListener("click",e=>{ const r=cv.getBoundingClientRect(); const mx=(e.clientX-r.left)*T.dpr, my=(e.clientY-r.top)*T.dpr;
+  let best=null, bd=(10*T.dpr)**2; D.homes.forEach((h,i)=>{ if(!h[3]&&!S.others) return; const[a,b]=px(h[1],h[2]); const d=(a-mx)**2+(b-my)**2; const w=h[3]?d:d*2; if(w<bd){bd=w;best=i;} });
+  if(best!=null){ kIdx=Math.max(0,D.cba_index.indexOf(best)); household(best);} });
+function setView(v){ S.view=v; $("vExp").setAttribute("aria-pressed",v==="exp"); $("vDiff").setAttribute("aria-pressed",v==="diff"); draw(); }
+$("vExp").onclick=()=>setView("exp"); $("vDiff").onclick=()=>setView("diff");
+$("vOth").onclick=()=>{ S.others=!S.others; $("vOth").setAttribute("aria-pressed",S.others); draw(); };
+$("jRepair").onclick=()=>{ Object.assign(S,{ev:"REPLAY",acc:"all",pay:"insurer"}); sync(); household(D.homes.findIndex(h=>h[0]===D.journeys.repair)); };
+$("jExit").onclick=()=>{ Object.assign(S,{ev:"REPLAY",acc:"all",pay:"insurer"}); sync(); household(D.homes.findIndex(h=>h[0]===D.journeys.exit)); };
+function sync(){ $("ev").value=S.ev; $("acc").value=S.acc; $("pay").value=S.pay; refresh(); }
+function refresh(){ banner(); summary(); jumpList(); if(S.sel!=null) household(S.sel); else draw(); }
+["ev","pa","pb","acc","pay"].forEach(id=>$(id).onchange=e=>{ S[id]=e.target.value; refresh(); });
+window.addEventListener("resize",draw);
+// URL hash state for repeatable screenshots: #ev=F100&pa=baseline&pb=optout&view=diff&sel=H0123
+(function(){ const q=new URLSearchParams(location.hash.slice(1)); ["ev","pa","pb","acc","pay"].forEach(k=>{if(q.get(k))S[k]=q.get(k)}); if(q.get("view"))S.view=q.get("view"); if(q.get("others")==="0")S.others=false;
+  $("ev").value=S.ev;$("pa").value=S.pa;$("pb").value=S.pb;$("acc").value=S.acc;$("pay").value=S.pay; setView(S.view); $("vOth").setAttribute("aria-pressed",S.others);
+  refresh(); if(q.get("sel")){ const i=D.homes.findIndex(h=>h[0]===q.get("sel")); if(i>=0) household(i);} })();
+</script>
+</body>
+</html>

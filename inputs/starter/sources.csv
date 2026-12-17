@@ -1,0 +1,11 @@
+source_id,source,link,use,verification_needed
+S1,Lismore flood risk management study,https://flooddata.ses.nsw.gov.au/flood-projects/lismore-floodplain-risk-management-study,design hydrology,find downloadable extents and grids confirm each AEP rights and datum
+S2,Lismore February results,https://flooddata.ses.nsw.gov.au/dataset/lismore-february-2022-flood-results,historical reconstruction,verify bytes resolution licence CRS and event edition
+S3,Lismore March results,https://flooddata.ses.nsw.gov.au/dataset/losmore-march-2022flood-results,second event,verify catalogued spelling access and compatibility
+S4,February damages spreadsheet,https://flooddata.ses.nsw.gov.au/related-dataset/lismore-february-2022-flood-damages-spreadsheet,model inputs,verify rights and distinguish modelled estimates from observed damage
+S5,ABS 2021 Lismore urban centre,https://www.abs.gov.au/census/find-census-data/quickstats/2021/UCL112012,aggregate population anchors,match boundary and use pre-event small-area data where appropriate
+S6,NSW Audit Office housing response,https://www.audit.nsw.gov.au/our-work/reports/flood-housing-response,accommodation and availability context,geography and scope are broader than mortgage cohort
+S7,Property flood information,https://www.lismore.nsw.gov.au/Community/Natural-hazards-and-emergency-information/Flood-information-for-Lismore1/Lismore-property-flood-information,1 percent mapping and floor information lead,check permissible reuse and floor coverage
+S8,Residential geography,to resolve,public or licensed residential dwelling distribution,document rights vintage coverage and synthetic fallback
+S9,Tenara deep research pack,https://chatgpt.com/library?file_id=libfile_5cb8ed9c5ec88191a05b75d3e2061537&account_id=personal,private background,brief is standalone if inaccessible
+S10,Three risk loops,https://chatgpt.com/library?file_id=libfile_83a73334e6908191842dee1d4cb10264&account_id=personal,private design reference,do not distribute
